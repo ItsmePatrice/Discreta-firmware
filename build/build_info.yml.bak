@@ -1,0 +1,4 @@
+west:
+  command: C:\ncs\toolchains\b620d30767\opt\bin\Scripts\west build -b nrf52dk_nrf52832
+  topdir: c:\ncs\v2.9.2
+  version: 1.2.0

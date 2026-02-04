@@ -1,0 +1,7 @@
+default: Discreta-firmware
+build_dir: C:/Users/patri/Discreta_Firmware/Discreta-firmware/build
+domains:
+  - name: Discreta-firmware
+    build_dir: C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/Discreta-firmware
+flash_order:
+  - Discreta-firmware

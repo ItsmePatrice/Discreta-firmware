@@ -1,0 +1,13 @@
+# Target labels
+ Discreta-firmware
+# Source files and their labels
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/CMakeFiles/Discreta-firmware
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/CMakeFiles/Discreta-firmware.rule
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/CMakeFiles/Discreta-firmware-complete.rule
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/Discreta-firmware-prefix/src/Discreta-firmware-stamp/Discreta-firmware-build.rule
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/Discreta-firmware-prefix/src/Discreta-firmware-stamp/Discreta-firmware-configure.rule
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/Discreta-firmware-prefix/src/Discreta-firmware-stamp/Discreta-firmware-download.rule
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/Discreta-firmware-prefix/src/Discreta-firmware-stamp/Discreta-firmware-install.rule
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/Discreta-firmware-prefix/src/Discreta-firmware-stamp/Discreta-firmware-mkdir.rule
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/Discreta-firmware-prefix/src/Discreta-firmware-stamp/Discreta-firmware-patch.rule
+C:/Users/patri/Discreta_Firmware/Discreta-firmware/build/_sysbuild/sysbuild/images/Discreta-firmware-prefix/src/Discreta-firmware-stamp/Discreta-firmware-update.rule
