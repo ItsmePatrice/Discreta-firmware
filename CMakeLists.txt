@@ -5,4 +5,8 @@ project(discreta_firmware)
 
 target_sources(app PRIVATE
     src/main.c
+    src/power/power_manager.c
+    src/button/button.c
+    src/leds/leds.c
+    src/state/device_state.c
 )
